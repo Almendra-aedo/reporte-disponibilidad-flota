@@ -17,7 +17,6 @@ from openpyxl.styles import Alignment, Font, PatternFill
 # ============================================================
 
 VEHICULOS_EXCLUIDOS = {
-    "GR5161",
     "GR5162",
     "GR5163",
     "GR5164",
