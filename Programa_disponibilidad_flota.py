@@ -16,12 +16,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 # EXCLUSIONES TEMPORALES
 # ============================================================
 
-VEHICULOS_EXCLUIDOS = {
-    "GR5162",
-    "GR5163",
-    "GR5164",
-    "GR5165",
-}
+VEHICULOS_EXCLUIDOS = {}
 
 
 API_KEY = os.environ["DRIVIN_API_KEY"]
